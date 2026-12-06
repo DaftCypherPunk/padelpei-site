@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "re.padelpei.app",
+      "sha256_cert_fingerprints": ["B6:02:E9:FC:1F:5C:E4:0A:E2:EC:EE:AC:C0:C9:39:19:D9:2D:50:F1:1C:33:05:6B:C4:95:A2:44:E1:70:60:80"]
+    }
+  }
+]
