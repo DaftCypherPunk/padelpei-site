@@ -1,4 +1,347 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Padel Péi · Trouve ta partie de padel à La Réunion</title><style>:root{color-scheme:dark}body{margin:0;background:#0E0F0F;color:#F3F3F1;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:40px 20px 64px}h1{font-size:30px;margin:16px 0 4px}h2{font-size:18px;margin:32px 0 8px;color:#FF7A45}
-p{color:#C9CCCA;margin:0 0 10px}a{color:#FF7A45}.muted{color:#9A9F9D;font-size:14px}.btn{display:inline-block;margin-top:6px;padding:12px 20px;border-radius:12px;background:#FF5B1F;color:#0E0F0F;font-weight:700;text-decoration:none}.stores{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:10px}.stores .btn{margin-top:0}.badge{display:inline-flex;align-items:center;height:48px}.badge img{display:block;height:48px;width:auto}.badge.gp img{height:48px}.card{margin-top:36px;padding:20px;border:1px solid #2A2D2D;border-radius:16px;background:#151717}.social{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px;max-width:440px}.soc{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px;border:1px solid #2A2D2D;border-radius:12px;background:#151717;color:#F3F3F1;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}.soc svg{flex:none}.logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1px}</style></head><body><main><div class="logo"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="31" cy="13" r="10.5" fill="#FF5B1F"/><g transform="rotate(-25 31 13)" fill="none" stroke="#F3F3F1" stroke-width="2.6" stroke-linecap="round"><path d="M23.9 6.8 C28 9.8 28 16.2 23.9 19.2"/><path d="M38.1 6.8 C34 9.8 34 16.2 38.1 19.2"/></g><path d="M4 54 C14 46 20 34 25 28 L29 31.5 L33 31.5 L37 28 C42 34 50 46 60 54 Z" fill="#F3F3F1"/></svg><svg width="121" height="23" viewBox="0 -1196 6387 1196" role="img" aria-label="Padel Péi"><path d="M421 -750Q515 -750 584 -718Q652 -686 688 -628Q724 -569 724 -491Q724 -414 688 -356Q652 -297 584 -265Q515 -233 421 -233H96V-399H408Q458 -399 486 -424Q514 -448 514 -491Q514 -535 486 -560Q458 -584 408 -584H114L207 -680V0H0V-750ZM894 -144V-311H1411V-144ZM1293 -750 1634 0H1413L1127 -662H1187L900 0H679L1020 -750ZM2099 -750Q2232 -750 2332 -704Q2433 -657 2488 -572Q2544 -488 2544 -375Q2544 -262 2488 -178Q2433 -93 2332 -46Q2232 0 2099 0H1725V-750ZM1931 -87 1832 -184H2115Q2182 -184 2231 -208Q2281 -231 2308 -274Q2335 -317 2335 -375Q2335 -434 2308 -476Q2281 -519 2231 -542Q2182 -566 2115 -566H1832L1931 -663ZM3303 -450V-300H2754V-450ZM2895 -375 2846 -74 2762 -168H3336V0H2639L2696 -375L2639 -750H3331V-582H2762L2846 -676ZM3683 -750V-92L3590 -184H4151V0H3476V-750ZM4918 -750Q5012 -750 5080 -718Q5149 -686 5185 -628Q5221 -569 5221 -491Q5221 -414 5185 -356Q5149 -297 5080 -265Q5012 -233 4918 -233H4593V-399H4905Q4955 -399 4983 -424Q5011 -448 5011 -491Q5011 -535 4983 -560Q4955 -584 4905 -584H4611L4704 -680V0H4497V-750ZM5969 -450V-300H5420V-450ZM5561 -375 5512 -74 5428 -168H6002V0H5305L5362 -375L5305 -750H5997V-582H5428L5512 -676ZM6142 -750H6349V0H6142Z" fill="#F3F3F1"/><circle cx="6245.5" cy="-1054.1" r="141.9" fill="#FF5B1F"/><g transform="rotate(-25 6245.5 -1054.1)" fill="none" stroke="#0E0F0F" stroke-width="28.4" stroke-linecap="round"><path d="M6175 -1162C6232 -1105 6232 -1003 6175 -946"/><path d="M6316 -1162C6259 -1105 6259 -1003 6316 -946"/></g></svg></div><div id="invite" class="card" style="display:none;margin-top:24px;border-color:#FF5B1F"><p id="invite-title" style="color:#F3F3F1;font-weight:700;font-size:18px;margin:0 0 6px"></p><p id="invite-text" style="margin:0"></p></div><script>(function(){var q=new URLSearchParams(location.search),ami=(q.get("ami")||"").trim().slice(0,30),partie=(q.get("partie")||"").replace(/[^0-9a-fA-F-]/g,""),place=(q.get("place")||"").replace(/[^A-Za-z0-9]/g,"").slice(0,12);if(!ami&&!partie)return;var t=document.getElementById("invite-title"),x=document.getElementById("invite-text");if(partie&&place){t.textContent="Une place t’attend dans une partie de padel 🎾";x.textContent="Installe Padel Péi, crée ton profil en une minute, puis touche à nouveau le lien que tu as reçu : tu prendras ta place dans la partie.";}else if(partie){t.textContent="On t’a partagé une partie de padel 🎾";x.textContent="Installe Padel Péi, crée ton profil en une minute, puis touche à nouveau le lien pour ouvrir la partie et la rejoindre.";}else{t.textContent=ami+" t’invite sur Padel Péi 🎾";x.textContent="Installe l’appli, crée ton profil en une minute et trouve des parties à ton niveau sur tous les clubs de l’île.";}if(partie){var a=document.createElement("a");a.className="btn";a.style.marginTop="14px";a.href="padelpei://partie/"+partie+(place?"?place="+place:"");a.textContent="J’ai déjà l’appli : ouvrir la partie";document.getElementById("invite").appendChild(a);}document.getElementById("invite").style.display="block";})();</script><h1>Trouve ta partie, partout sur l’île.</h1><p>Padel Péi met en relation les joueurs de padel de La Réunion : parties ouvertes sur tous les clubs, à ton niveau, et une alerte dès qu’une partie tombe sur tes créneaux.</p><div class="stores" id="stores"><a class="badge" id="ios" href="https://apps.apple.com/fr/app/id6834062065" rel="noopener"><img src="badge-app-store.svg" alt="Télécharger dans l’App Store" height="48"></a><a class="badge gp" id="android" href="https://play.google.com/store/apps/details?id=re.padelpei.app" rel="noopener"><img src="badge-google-play.png" alt="Disponible sur Google Play" height="48" onerror="this.parentNode.className='btn';this.parentNode.textContent='Télécharger sur Android'"></a></div><p class="muted" style="margin-top:10px">Gratuit, sur l’App Store et Google Play.</p><script>(function(){if(/android/i.test(navigator.userAgent||"")){var s=document.getElementById("stores");s.insertBefore(document.getElementById("android"),document.getElementById("ios"));}})();</script><div class="social" id="social" ><a href="https://www.instagram.com/padelpei/" rel="noopener" class="soc"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>Instagram</a><a href="https://www.facebook.com/share/197AdvZZK4/" rel="noopener" class="soc"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.2L14.1 2.2C10.9 2.2 10.2 4.6 10.2 6.1v2.4H8v3.7h2.2V22H14v-9.8h2.8l.4-3.7H14z"/></svg>Facebook</a></div><p style="margin-top:28px"><a href="confidentialite.html">Politique de confidentialité</a> · <a href="mailto:contact@padelpei.re">contact@padelpei.re</a></p><p class="muted" id="soutien" style="margin-top:48px;font-size:13px">Padel Péi est gratuit et sans pub. Envie de participer aux frais (serveurs, comptes Apple et Google) ? <a id="don" href="https://ko-fi.com/padelpei" rel="noopener" style="color:#9A9F9D">Offre une bière 🍺</a></p><div id="kofi" style="display:none;margin-top:12px;border-radius:12px;overflow:hidden;background:#f9f9f9"></div><script>(function(){var a=document.getElementById("don"),box=document.getElementById("kofi");a.addEventListener("click",function(e){e.preventDefault();if(!box.firstChild){var f=document.createElement("iframe");f.src="https://ko-fi.com/padelpei/?hidefeed=true&widget=true&embed=true&preview=true";f.title="Offrir une bière à Padel Péi sur Ko-fi";f.style.cssText="border:none;width:100%;height:712px;padding:4px;background:#f9f9f9";box.appendChild(f);}box.style.display="block";box.scrollIntoView({behavior:"smooth",block:"start"});});})();</script></main></body></html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padel Péi · Trouve ta partie de padel à La Réunion</title>
+<meta name="description" content="Padel Péi met en relation les joueurs de padel de La Réunion : parties ouvertes sur les 22 clubs de l'île, à ton niveau, alertes sur tes créneaux, demande urgente, tournois et classement FFT. Gratuit, sans pub.">
+<meta name="theme-color" content="#0E0F0F">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://padelpei.re/">
+<meta property="og:title" content="Padel Péi · Trouve ta partie de padel à La Réunion">
+<meta property="og:description" content="Parties ouvertes sur les 22 clubs de l'île, à ton niveau. Gratuit, sans pub, sur iPhone et Android.">
+<meta property="og:image" content="https://padelpei.re/img/partage.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Unbounded";src:url(fonts/unbounded.woff) format("woff");font-weight:500 800;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter.woff) format("woff");font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--bg:#0E0F0F;--roche:#18191A;--roche2:#1E2021;--trait:#2A2D2D;--ink:#F3F3F1;--soft:#C9CCCA;--muted:#9A9F9D;--lava:#FF5B1F;--lavaText:#FF7A45;--lagon:#2EC4B6;--lagonText:#4FD1C5;--lagonTint:#0E2120;--display:"Unbounded",system-ui,sans-serif;--body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--lavaText)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4.4vw,44px)}
+h3{font-size:19px;font-weight:600;line-height:1.25}
+p{margin:0;color:var(--soft)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--lavaText)}
+.eyebrow::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--lava)}
+.lead{font-size:19px;color:var(--soft);max-width:560px}
+.muted{color:var(--muted)}
+section{padding:96px 0}
+.sec-head{display:grid;gap:14px;max-width:720px;margin-bottom:44px}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:20;background:rgba(14,15,15,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--soft);text-decoration:none;font-size:15px;font-weight:500}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:14px;background:var(--lava);color:#160700;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid #3E4243}
+@media (max-width:820px){.nav ul{display:none}}
+@media (max-width:420px){.badge,.badge img{height:44px}.stores{gap:10px}}
+
+/* Héros */
+.hero{position:relative;overflow:hidden;padding:72px 0 40px}
+.hero::before{content:"";position:absolute;inset:auto -20% -40% 30%;height:620px;background:radial-gradient(closest-side,rgba(255,91,31,.28),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:-30% 40% auto -25%;height:520px;background:radial-gradient(closest-side,rgba(46,196,182,.13),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,66px);margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--lava)}
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
+.badge{display:inline-flex;align-items:center;height:52px}
+.badge img{height:52px;width:auto}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:var(--muted)}
+.trust span{display:inline-flex;align-items:center;gap:7px}
+.trust span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lagon)}
+.phones{position:relative;height:620px}
+.phone{position:absolute;width:280px;border-radius:30px;box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06)}
+.phone.a{right:150px;top:30px;transform:rotate(-6deg);z-index:2}
+.phone.b{right:0;top:0;transform:rotate(5deg);opacity:.96}
+.volcan{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);width:min(1100px,140vw);opacity:.5;pointer-events:none}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.phones{height:470px;max-width:440px;margin:10px auto 0;width:100%}.phone{width:210px}.phone.a{right:auto;left:0}.phone.b{right:0}}
+
+#invite{display:none;margin:0 0 22px;padding:18px 20px;border:1px solid var(--lava);border-radius:18px;background:#1F1410;max-width:560px}
+#invite-title{color:var(--ink);font-weight:700;font-size:18px;margin:0 0 6px}
+
+/* Chiffres */
+.facts{border-top:1px solid var(--trait);border-bottom:1px solid var(--trait);background:var(--roche)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:28px 18px;border-left:1px solid var(--trait)}
+.fact:first-child{border-left:0}
+.fact b{display:block;font-family:var(--display);font-size:34px;font-weight:700;color:var(--ink)}
+.fact span{font-size:14px;color:var(--muted)}
+@media (max-width:700px){.facts .wrap{grid-template-columns:1fr 1fr}.fact:nth-child(3){border-left:0}.fact:nth-child(n+3){border-top:1px solid var(--trait)}}
+
+/* Fonctionnalités */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--roche);border:1px solid var(--trait);border-radius:22px;padding:26px;display:grid;gap:12px;align-content:start}
+.card p{font-size:15.5px}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#2A1810;color:var(--lavaText)}
+.ico.l{background:var(--lagonTint);color:var(--lagonText)}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--lagonText);background:var(--lagonTint);border:1px solid #1F6F68;border-radius:999px;padding:2px 10px;justify-self:start}
+@media (max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.grid3{grid-template-columns:1fr}}
+
+/* Vitrines */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:40px 0}
+.show.rev .show-img{order:2}
+.show-img{display:flex;justify-content:center;position:relative}
+.show-img::before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,91,31,.22),transparent)}
+.show-img.l::before{background:radial-gradient(closest-side,rgba(46,196,182,.2),transparent)}
+.show-img img{position:relative;width:270px;border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}
+.show-txt{display:grid;gap:16px}
+.show-txt h2{font-size:clamp(26px,3.6vw,38px)}
+.checks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;color:var(--soft);font-size:16px}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--lagonTint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.6L14 7.6' fill='none' stroke='%234FD1C5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+@media (max-width:820px){.show{grid-template-columns:1fr;gap:30px}.show.rev .show-img{order:0}}
+
+/* Étapes */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{position:relative;padding:28px 24px;border-radius:22px;background:linear-gradient(180deg,#1C1E1F,#151617);border:1px solid var(--trait);display:grid;gap:10px}
+.step::before{counter-increment:s;content:counter(s);font-family:var(--display);font-weight:700;font-size:46px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--lava)}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* Clubs */
+.zones{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.zone{background:var(--roche);border:1px solid var(--trait);border-radius:20px;padding:20px}
+.zone h3{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;margin-bottom:12px}
+.zone h3 small{font-family:var(--body);font-size:13px;font-weight:500;color:var(--muted)}
+.zone ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.zone li{font-size:14.5px;color:var(--ink);line-height:1.3}
+.zone li span{display:block;font-size:12.5px;color:var(--muted)}
+@media (max-width:900px){.zones{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.zones{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:820px;display:grid;gap:10px}
+details{background:var(--roche);border:1px solid var(--trait);border-radius:18px;padding:0 22px}
+summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:600;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-family:var(--display);font-size:22px;color:var(--lavaText)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 20px;font-size:16px}
+
+/* Appel final */
+.cta{position:relative;overflow:hidden;border-radius:30px;padding:64px 40px;text-align:center;background:linear-gradient(135deg,#2A1810 0%,#1A1112 45%,#0E2120 100%);border:1px solid #4A2412}
+.cta h2{max-width:720px;margin:14px auto 14px}
+.cta .stores{justify-content:center}
+.cta p{max-width:560px;margin:0 auto}
+
+/* Pied */
+footer{padding:56px 0 40px;border-top:1px solid var(--trait);margin-top:24px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.foot h4{font-family:var(--display);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{color:var(--soft);text-decoration:none;font-size:15px}
+.foot a:hover{color:var(--ink)}
+.soc{display:inline-flex;align-items:center;gap:8px}
+.small{font-size:13px;color:var(--muted);margin-top:36px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media (max-width:720px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Padel Péi, accueil"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><circle cx="31" cy="13" r="10.5" fill="#FF5B1F"/><g transform="rotate(-25 31 13)" fill="none" stroke="#0E0F0F" stroke-width="2.6" stroke-linecap="round"><path d="M23.9 6.8 C28 9.8 28 16.2 23.9 19.2"/><path d="M38.1 6.8 C34 9.8 34 16.2 38.1 19.2"/></g><path d="M4 54 C14 46 20 34 25 28 L29 31.5 L33 31.5 L37 28 C42 34 50 46 60 54 Z" fill="#F3F3F1"/><path d="M31 31.5 L27.5 41 L33 47.5 L30 54" fill="none" stroke="#FF5B1F" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></svg><svg width="109" height="20" viewBox="0 -1196 6387 1196" role="img" aria-label="Padel Péi"><path d="M421 -750Q515 -750 584 -718Q652 -686 688 -628Q724 -569 724 -491Q724 -414 688 -356Q652 -297 584 -265Q515 -233 421 -233H96V-399H408Q458 -399 486 -424Q514 -448 514 -491Q514 -535 486 -560Q458 -584 408 -584H114L207 -680V0H0V-750ZM894 -144V-311H1411V-144ZM1293 -750 1634 0H1413L1127 -662H1187L900 0H679L1020 -750ZM2099 -750Q2232 -750 2332 -704Q2433 -657 2488 -572Q2544 -488 2544 -375Q2544 -262 2488 -178Q2433 -93 2332 -46Q2232 0 2099 0H1725V-750ZM1931 -87 1832 -184H2115Q2182 -184 2231 -208Q2281 -231 2308 -274Q2335 -317 2335 -375Q2335 -434 2308 -476Q2281 -519 2231 -542Q2182 -566 2115 -566H1832L1931 -663ZM3303 -450V-300H2754V-450ZM2895 -375 2846 -74 2762 -168H3336V0H2639L2696 -375L2639 -750H3331V-582H2762L2846 -676ZM3683 -750V-92L3590 -184H4151V0H3476V-750ZM4918 -750Q5012 -750 5080 -718Q5149 -686 5185 -628Q5221 -569 5221 -491Q5221 -414 5185 -356Q5149 -297 5080 -265Q5012 -233 4918 -233H4593V-399H4905Q4955 -399 4983 -424Q5011 -448 5011 -491Q5011 -535 4983 -560Q4955 -584 4905 -584H4611L4704 -680V0H4497V-750ZM5969 -450V-300H5420V-450ZM5561 -375 5512 -74 5428 -168H6002V0H5305L5362 -375L5305 -750H5997V-582H5428L5512 -676ZM6142 -750H6349V0H6142Z" fill="#F3F3F1"/><circle cx="6245.5" cy="-1054.1" r="141.9" fill="#FF5B1F"/></svg></a>
+    <ul>
+      <li><a href="#fonctionnalites">L'appli</a></li>
+      <li><a href="#comment">Comment ça marche</a></li>
+      <li><a href="#clubs">Les clubs</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+    <a class="btn" href="#telecharger">Télécharger</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div id="invite"><p id="invite-title"></p><p id="invite-text" style="margin:0"></p></div>
+      <span class="eyebrow">Le padel à La Réunion</span>
+      <h1>Trouve ta partie, <em>partout</em> sur l'île.</h1>
+      <p class="lead">Des parties ouvertes sur les 22 clubs de La Réunion, des joueurs à ton niveau, et une alerte dès qu'une partie tombe sur tes créneaux.</p>
+      <div class="stores" data-stores>
+        <a class="badge ios" href="https://apps.apple.com/fr/app/id6834062065" rel="noopener"><img src="badge-app-store.svg" alt="Télécharger dans l'App Store" height="52"></a>
+        <a class="badge android" href="https://play.google.com/store/apps/details?id=re.padelpei.app" rel="noopener"><img src="badge-google-play.png" alt="Disponible sur Google Play" height="52"></a>
+      </div>
+      <div class="trust"><span>Gratuit et sans pub</span><span>iPhone et Android</span><span>Fait à La Réunion</span></div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <img class="phone b" src="img/app-carte.webp" alt="" width="560" height="1220">
+      <img class="phone a" src="img/app-parties.webp" alt="" width="560" height="1220">
+    </div>
+  </div>
+  <svg class="volcan" viewBox="0 0 1200 160" aria-hidden="true"><path d="M0 160 C180 150 330 120 470 70 L560 30 L600 38 L640 30 L730 70 C870 120 1020 150 1200 160" fill="none" stroke="#2A2D2D" stroke-width="2"/><path d="M600 38 L585 80 L612 108 L598 150" fill="none" stroke="#FF5B1F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><b>22</b><span>clubs de l'île référencés</span></div>
+    <div class="fact"><b>4</b><span>zones : Nord, Est, Ouest, Sud</span></div>
+    <div class="fact"><b>1 à 8</b><span>niveaux, au centième près</span></div>
+    <div class="fact"><b>0 €</b><span>gratuit, sans pub</span></div>
+  </div>
+</div>
+
+<section id="fonctionnalites">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">L'appli</span>
+      <h2>Tout ce qu'il faut pour jouer plus souvent.</h2>
+      <p class="lead">Fini les messages dans dix groupes WhatsApp pour trouver un quatrième. Padel Péi rassemble les joueurs de l'île au même endroit.</p>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.2 5.2c2.6 2.4 2.6 11.2 0 13.6M17.8 5.2c-2.6 2.4-2.6 11.2 0 13.6"/></svg></div><h3>Parties ouvertes à ton niveau</h3><p>Toutes les parties de l'île, filtrées par zone, par club favori et par niveau. Une place libre ? Tu rejoins en un geste.</p></div>
+      <div class="card reveal"><div class="ico l"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg></div><h3>Alertes sur tes créneaux</h3><p>Dis quand tu peux jouer : tu es prévenu dès qu'une partie s'ouvre sur ton créneau, ou quand assez de joueurs sont dispos pour en monter une.</p><span class="tag">Nouveau : inscription automatique</span></div>
+      <div class="card reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Demande urgente</h3><p>Il te manque un joueur ce soir ? En dix secondes, les joueurs du bon niveau, du bon côté et de la bonne zone sont prévenus.</p></div>
+      <div class="card reveal"><div class="ico l"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3 6-7"/><path d="M15 7h4v4"/></svg></div><h3>Niveau précis et fiabilité</h3><p>Entre le score à la fin du match : ton niveau évolue au centième, avec sa fiabilité, ton niveau de départ et ton meilleur niveau.</p></div>
+      <div class="card reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 20h7"/></svg></div><h3>Tournois et partenaires</h3><p>Le calendrier des tournois de l'île, ceux à ton niveau, et les joueurs qui cherchent un partenaire. Ton classement FFT France et Réunion en prime.</p></div>
+      <div class="card reveal"><div class="ico l"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Clubs, carte et réservation</h3><p>Les 22 clubs sur une carte, avec un accès direct à leur réservation, leur téléphone et l'itinéraire.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="show reveal">
+      <div class="show-img l"><img src="img/app-dispos.webp" alt="Écran Mes dispos de Padel Péi" width="560" height="1220" loading="lazy"></div>
+      <div class="show-txt">
+        <span class="eyebrow">Tes dispos</span>
+        <h2>Dis quand tu peux jouer. On s'occupe du reste.</h2>
+        <p>Chaque samedi matin au Sud, ce jeudi soir à l'Ouest : ajoute tes créneaux une fois pour toutes.</p>
+        <ul class="checks"><li>Une alerte quand une partie à ton niveau s'ouvre sur ton créneau</li><li>Un signal quand 4 joueurs de même niveau sont dispos au même moment</li><li>En option : inscription automatique, tu peux toujours te retirer</li></ul>
+      </div>
+    </div>
+    <div class="show rev reveal">
+      <div class="show-img"><img src="img/app-urgent.webp" alt="Écran Demande urgente de Padel Péi" width="560" height="1220" loading="lazy"></div>
+      <div class="show-txt">
+        <span class="eyebrow">Demande urgente</span>
+        <h2>Un joueur se désiste ? Remplacé en quelques minutes.</h2>
+        <p>Indique l'heure, le club, le niveau et le côté recherché. Les joueurs qui collent sont prévenus tout de suite : premier arrivé, premier servi.</p>
+        <ul class="checks"><li>Aujourd'hui ou demain, en dix secondes</li><li>Seulement les joueurs du bon niveau et de la zone</li><li>Garde-fous contre les abus</li></ul>
+      </div>
+    </div>
+    <div class="show reveal">
+      <div class="show-img l"><img src="img/app-tournois.webp" alt="Écran Tournois de Padel Péi" width="560" height="1220" loading="lazy"></div>
+      <div class="show-txt">
+        <span class="eyebrow">Tournois</span>
+        <h2>Tous les tournois de l'île, et ton partenaire avec.</h2>
+        <p>Le calendrier du mois, les P25 aux P1000, les championnats et les animations des clubs. Cherche un partenaire à ton niveau et formez votre équipe dans l'appli.</p>
+        <ul class="checks"><li>Filtres par niveau, zone et tableau</li><li>Proposer de faire équipe, accepter, ajouter au calendrier</li><li>Ton rang FFT France et Réunion</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comment" style="background:var(--roche)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Comment ça marche</span>
+      <h2>Ta première partie en trois étapes.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Crée ton profil</h3><p>Une minute : ton prénom, ta zone et ton niveau. Tu hésites ? Le questionnaire te le calcule en quelques questions.</p></div>
+      <div class="step reveal"><h3>Ajoute tes dispos</h3><p>Indique tes créneaux habituels ou ponctuels. L'appli te prévient dès que ça matche.</p></div>
+      <div class="step reveal"><h3>Joue</h3><p>Rejoins une partie ouverte ou propose la tienne. À la fin, entre le score : ton niveau s'affine.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="clubs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Les clubs</span>
+      <h2>Les 22 clubs de l'île, au même endroit.</h2>
+      <p class="lead">Ton club n'y est pas, ou une info a changé ? Écris-nous à <a href="mailto:contact@padelpei.re">contact@padelpei.re</a>.</p>
+    </div>
+    <div class="zones reveal"><div class="zone"><h3>Nord<small>3 clubs</small></h3><ul><li>Hangar Padel<span>Sainte-Marie</span></li><li>TCM Champ-Fleuri<span>Saint-Denis</span></li><li>Tennis Club Dionysien<span>Saint-Denis</span></li></ul></div><div class="zone"><h3>Ouest<small>9 clubs</small></h3><ul><li>Club Sain-Gym<span>Saint-Gilles-les-Bains</span></li><li>Coco Padel<span>Saint-Leu</span></li><li>Hermitage Académie Tennis<span>Saint-Gilles-les-Bains</span></li><li>Kaz à Padel<span>La Possession</span></li><li>Oasis Padel Club<span>Saint-Paul</span></li><li>Padel Passion<span>Saint-Gilles-les-Bains</span></li><li>Réunion Padel Club<span>Saint-Paul</span></li><li>TC de la Baie de Saint-Paul<span>Saint-Paul</span></li><li>USPG Tennis Padel<span>Le Port</span></li></ul></div><div class="zone"><h3>Sud<small>9 clubs</small></h3><ul><li>4Padel Saint-Louis<span>Saint-Louis</span></li><li>Endemik Club<span>Saint-Louis</span></li><li>Mango Padel Club<span>L'Étang-Salé</span></li><li>Padel de Bourbon<span>L'Étang-Salé</span></li><li>Padel Paradise<span>Saint-Pierre</span></li><li>TCMT<span>Le Tampon</span></li><li>Tennis Club de Casabona<span>Saint-Pierre</span></li><li>Tennis Club de Saint-Pierre<span>Saint-Pierre</span></li><li>Tennis Club Dominicain<span>L'Étang-Salé</span></li></ul></div><div class="zone"><h3>Est<small>1 club</small></h3><ul><li>Bocage Padel Club<span>Sainte-Suzanne</span></li></ul></div></div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Les réponses aux questions fréquentes.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>C'est vraiment gratuit ?</summary><p>Oui. Padel Péi est gratuit pour les joueurs, sans abonnement et sans publicité. La réservation et le paiement du terrain se font toujours auprès de ton club.</p></details>
+      <details><summary>Comment est calculé mon niveau ?</summary><p>Tu pars du niveau que tu déclares (de 1 à 8). Après chaque score validé, il évolue selon le résultat, le nombre de jeux gagnés et le niveau des adversaires ; un match en 1 set compte moins qu'un match en 2 sets. La fiabilité monte avec le nombre de matchs. Après ta première partie classée, tu peux seulement baisser ton niveau toi-même : il monte en gagnant.</p></details>
+      <details><summary>Je ne trouve personne à mon niveau, je fais comment ?</summary><p>Ajoute tes dispos : tu seras prévenu dès qu'une partie s'ouvre sur ton créneau. Tu peux aussi proposer ta partie, prévenir tes joueurs favoris, ou lancer une demande urgente pour le jour même.</p></details>
+      <details><summary>Est-ce que je peux réserver le terrain dans l'appli ?</summary><p>Pas encore : chaque fiche club mène directement à sa plateforme de réservation et à son téléphone. La réservation intégrée est à l'étude avec les clubs.</p></details>
+      <details><summary>Mes données sont-elles protégées ?</summary><p>Ton numéro WhatsApp n'est visible que des joueurs de tes parties, tes statistiques peuvent être privées, et tu peux supprimer ton compte à tout moment depuis les Réglages. Tout est détaillé dans la <a href="confidentialite.html">politique de confidentialité</a>.</p></details>
+      <details><summary>Je gère un club, comment apparaître ou mettre en avant mes tournois ?</summary><p>Écris-nous à <a href="mailto:contact@padelpei.re">contact@padelpei.re</a> : on met à jour ta fiche, tes liens de réservation et tes tournois, et on peut te fournir une affiche avec QR code pour tes joueurs.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="telecharger" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta reveal">
+      <span class="eyebrow">Gratuit sur iPhone et Android</span>
+      <h2>Ta prochaine partie est peut-être déjà ouverte.</h2>
+      <p>Installe Padel Péi, crée ton profil en une minute et rejoins les joueurs de l'île.</p>
+      <div class="stores" data-stores>
+        <a class="badge ios" href="https://apps.apple.com/fr/app/id6834062065" rel="noopener"><img src="badge-app-store.svg" alt="Télécharger dans l'App Store" height="52"></a>
+        <a class="badge android" href="https://play.google.com/store/apps/details?id=re.padelpei.app" rel="noopener"><img src="badge-google-play.png" alt="Disponible sur Google Play" height="52"></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#" aria-label="Padel Péi"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><circle cx="31" cy="13" r="10.5" fill="#FF5B1F"/><g transform="rotate(-25 31 13)" fill="none" stroke="#0E0F0F" stroke-width="2.6" stroke-linecap="round"><path d="M23.9 6.8 C28 9.8 28 16.2 23.9 19.2"/><path d="M38.1 6.8 C34 9.8 34 16.2 38.1 19.2"/></g><path d="M4 54 C14 46 20 34 25 28 L29 31.5 L33 31.5 L37 28 C42 34 50 46 60 54 Z" fill="#F3F3F1"/><path d="M31 31.5 L27.5 41 L33 47.5 L30 54" fill="none" stroke="#FF5B1F" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></svg><svg width="109" height="20" viewBox="0 -1196 6387 1196" role="img" aria-label="Padel Péi"><path d="M421 -750Q515 -750 584 -718Q652 -686 688 -628Q724 -569 724 -491Q724 -414 688 -356Q652 -297 584 -265Q515 -233 421 -233H96V-399H408Q458 -399 486 -424Q514 -448 514 -491Q514 -535 486 -560Q458 -584 408 -584H114L207 -680V0H0V-750ZM894 -144V-311H1411V-144ZM1293 -750 1634 0H1413L1127 -662H1187L900 0H679L1020 -750ZM2099 -750Q2232 -750 2332 -704Q2433 -657 2488 -572Q2544 -488 2544 -375Q2544 -262 2488 -178Q2433 -93 2332 -46Q2232 0 2099 0H1725V-750ZM1931 -87 1832 -184H2115Q2182 -184 2231 -208Q2281 -231 2308 -274Q2335 -317 2335 -375Q2335 -434 2308 -476Q2281 -519 2231 -542Q2182 -566 2115 -566H1832L1931 -663ZM3303 -450V-300H2754V-450ZM2895 -375 2846 -74 2762 -168H3336V0H2639L2696 -375L2639 -750H3331V-582H2762L2846 -676ZM3683 -750V-92L3590 -184H4151V0H3476V-750ZM4918 -750Q5012 -750 5080 -718Q5149 -686 5185 -628Q5221 -569 5221 -491Q5221 -414 5185 -356Q5149 -297 5080 -265Q5012 -233 4918 -233H4593V-399H4905Q4955 -399 4983 -424Q5011 -448 5011 -491Q5011 -535 4983 -560Q4955 -584 4905 -584H4611L4704 -680V0H4497V-750ZM5969 -450V-300H5420V-450ZM5561 -375 5512 -74 5428 -168H6002V0H5305L5362 -375L5305 -750H5997V-582H5428L5512 -676ZM6142 -750H6349V0H6142Z" fill="#F3F3F1"/><circle cx="6245.5" cy="-1054.1" r="141.9" fill="#FF5B1F"/></svg></a>
+        <p class="muted" style="margin-top:14px;max-width:340px;font-size:15px">L'appli des joueurs de padel de La Réunion. Faite sur l'île, pour l'île.</p>
+      </div>
+      <div>
+        <h4>Suivre</h4>
+        <ul>
+          <li><a class="soc" href="https://www.instagram.com/padelpei/" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>Instagram</a></li>
+          <li><a class="soc" href="https://www.facebook.com/share/197AdvZZK4/" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.2L14.1 2.2C10.9 2.2 10.2 4.6 10.2 6.1v2.4H8v3.7h2.2V22H14v-9.8h2.8l.4-3.7H14z"/></svg>Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Infos</h4>
+        <ul>
+          <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="mailto:contact@padelpei.re">contact@padelpei.re</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" id="soutien" style="margin-top:36px;font-size:13px">Padel Péi est gratuit et sans pub. Envie de participer aux frais (serveurs, comptes Apple et Google) ? <a id="don" href="https://ko-fi.com/padelpei" rel="noopener" style="color:#9A9F9D">Offre une bière 🍺</a></p>
+    <div id="kofi" style="display:none;margin-top:12px;border-radius:12px;overflow:hidden;background:#f9f9f9;max-width:560px"></div>
+    <div class="small"><span>© 2026 Padel Péi</span><span>Fait avec 🧡 à La Réunion</span></div>
+  </div>
+</footer>
+
+<script>
+// Lien d'invitation (?ami=…, ?partie=…&place=…) : message d'accueil adapté.
+(function(){var q=new URLSearchParams(location.search),ami=(q.get("ami")||"").trim().slice(0,30),partie=(q.get("partie")||"").replace(/[^0-9a-fA-F-]/g,""),place=(q.get("place")||"").replace(/[^A-Za-z0-9]/g,"").slice(0,12);if(!ami&&!partie)return;var t=document.getElementById("invite-title"),x=document.getElementById("invite-text");if(partie&&place){t.textContent="Une place t’attend dans une partie de padel 🎾";x.textContent="Installe Padel Péi, crée ton profil en une minute, puis touche à nouveau le lien que tu as reçu : tu prendras ta place dans la partie.";}else if(partie){t.textContent="On t’a partagé une partie de padel 🎾";x.textContent="Installe Padel Péi, crée ton profil en une minute, puis touche à nouveau le lien pour ouvrir la partie et la rejoindre.";}else{t.textContent=ami+" t’invite sur Padel Péi 🎾";x.textContent="Installe l’appli, crée ton profil en une minute et trouve des parties à ton niveau sur tous les clubs de l’île.";}if(partie){var a=document.createElement("a");a.className="btn";a.style.marginTop="14px";a.href="padelpei://partie/"+partie+(place?"?place="+place:"");a.textContent="J’ai déjà l’appli : ouvrir la partie";document.getElementById("invite").appendChild(a);}document.getElementById("invite").style.display="block";})();
+// Sur Android, le badge Google Play passe en premier.
+(function(){if(!/android/i.test(navigator.userAgent||""))return;document.querySelectorAll("[data-stores]").forEach(function(s){var a=s.querySelector(".android");if(a)s.insertBefore(a,s.firstChild);});})();
+// Si l'image Google Play ne charge pas : bouton texte.
+document.querySelectorAll(".badge.android img").forEach(function(i){i.addEventListener("error",function(){var p=i.parentNode;p.className="btn";p.textContent="Télécharger sur Android";});});
+// Don : le module Ko-fi ne se charge qu'au clic.
+(function(){var a=document.getElementById("don"),box=document.getElementById("kofi");a.addEventListener("click",function(e){e.preventDefault();if(!box.firstChild){var f=document.createElement("iframe");f.src="https://ko-fi.com/padelpei/?hidefeed=true&widget=true&embed=true&preview=true";f.title="Offrir une bière à Padel Péi sur Ko-fi";f.style.cssText="border:none;width:100%;height:712px;padding:4px;background:#f9f9f9";box.appendChild(f);}box.style.display="block";box.scrollIntoView({behavior:"smooth",block:"start"});});})();
+// Apparition douce des blocs au défilement.
+(function(){var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("on")});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);}});},{rootMargin:"0px 0px -8% 0px"});els.forEach(function(e){io.observe(e)});})();
+</script>
+</body>
+</html>
