@@ -2,9 +2,24 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["MV5JY9H53M.re.padelpei.app"],
+        "appIDs": [
+          "MV5JY9H53M.re.padelpei.app"
+        ],
         "components": [
-          { "/": "/", "?": { "partie": "?*" }, "comment": "Lien d'une partie partagée (et place d'invité)" }
+          {
+            "/": "/",
+            "?": {
+              "partie": "?*"
+            },
+            "comment": "Lien d'une partie partagée (et place d'invité)"
+          },
+          {
+            "/": "/",
+            "?": {
+              "evenement": "?*"
+            },
+            "comment": "Lien d'un événement (place gardée à son nom)"
+          }
         ]
       }
     ]
