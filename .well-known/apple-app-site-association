@@ -19,6 +19,13 @@
               "evenement": "?*"
             },
             "comment": "Lien d'un événement (place gardée à son nom)"
+          },
+          {
+            "/": "/",
+            "?": {
+              "coach": "?*"
+            },
+            "comment": "Lien d'invitation d'un coach (sa fiche à compléter)"
           }
         ]
       }
