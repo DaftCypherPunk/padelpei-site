@@ -26,6 +26,13 @@
               "coach": "?*"
             },
             "comment": "Lien d'invitation d'un coach (sa fiche à compléter)"
+          },
+          {
+            "/": "/",
+            "?": {
+              "cours": "?*"
+            },
+            "comment": "Lien d'un cours de coach (réserver sa place)"
           }
         ]
       }
